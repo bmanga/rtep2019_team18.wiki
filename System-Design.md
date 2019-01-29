@@ -16,15 +16,14 @@
 Connectors between the prototype shoes, the joint bands, and the belt will ensure the communication among the different hardware components, alongside comfort to patients of different anatomical sizes, and portability.
 
 ## **Software**
-The primary goal of the software in this system is to capture the data from the sensors worn by the user, process this data and then provide feedback based on their gait characteristics. There will be two modes of operation for the software, “Training” and “Gait Analysis”. In training mode the user will perform rehabilitation exercises, the software will track their performance and provide feedback. In Gait Analysis mode the software will monitor the characteristics of the users gait, alerting them if their walking differs from that of a healthy patient.
+The primary goal of the software in this system is to capture the data from the sensors worn by the patient, process this data and then provide feedback based on their gait characteristics. There will be two modes of operation for the software, “Training” and “Gait Analysis”. In training mode the patient will perform rehabilitation exercises, the software will track their performance and provide feedback. In Gait Analysis mode the software will monitor the characteristics of the patients gait, alerting them if any irregularities are detected.
 
 ### **Data Acquisition:**
 The movement of the patient will be recorded by polling each of the sensors mentioned. Separate threads will handle the data from the pressure sensors and IMU’s. Whenever data from one of these sensors is available the appropriate thread will woken up and the data will be read in for processing.
 
 ### **Data Processing:**
-The data collected from the sensors will be used to detect when the characteristics of the users gait differs from those of a healthy person’s gait. 
 
-Once again separate threads will be used to process the data from the pressure sensors and IMU’s. When in “Gait” mode, deviation from a healthy gait detected by either of the sensors will result in feedback (audio or vibration) being sent to the user to alert them to this deviation. In “Training” mode the aim is not to detect deviations from a healthy gait but rather to provide the user with feedback on their performance in a variety of training exercises. This feedback will be communicated through a GUI also running on the Raspberry Pi.
+Separate threads will be used to process the data from the pressure sensors and IMU’s. When in Gait Analysis mode, irregularities in the patients gait detected by either of the sensors will result in feedback (audio and vibrotactile) being sent to the user to alert them to this irregularity. In Training mode the aim is to provide the user with feedback on their performance in a variety of training exercises. This feedback will be communicated through a GUI also running on the Raspberry Pi.
 
 ### I/O
 User interaction with the software will take place primarily through use of a GUI. From the GUI the user will be able to receive feedback on their gait characteristics, their performance in training exercises and switch between gait and training modes.
