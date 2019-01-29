@@ -13,7 +13,7 @@ The GRF is the force exerted by the ground on the body during the gait cycle. On
 
 <img width="307" alt="gait graph" src="https://user-images.githubusercontent.com/16757699/51929671-acd0d080-23f0-11e9-86a0-8c61c3449774.PNG">
 
-Analysis of the ankle joint reveals that the foot undergoes dorsiflexion from the moment of initial contact with the ground (i.e. heel strike) to the terminal stance, prior to lifting of the foot at the beginning of the swing phase, whereby, as a result of plantarflexion, the joint angle becomes negative.  Towards the end of the gait cycle, the ankle finally dorsiflexes before returning to its initial position. The figure3 below shows a decrease in both the maximum dorsiflexion and plantarflexion in patients affected by stroke[3]. 
+Analysis of the ankle joint reveals that the foot undergoes dorsiflexion from the moment of initial contact with the ground (i.e. heel strike) to the terminal stance, prior to lifting of the foot at the beginning of the swing phase, whereby, as a result of plantarflexion, the joint angle becomes negative.  Towards the end of the gait cycle, the ankle finally dorsiflexes before returning to its initial position. The figure below shows a decrease in both the maximum dorsiflexion and plantarflexion in patients affected by stroke[3]. 
 
 <img width="337" alt="gait graph 2" src="https://user-images.githubusercontent.com/16757699/51929752-e0135f80-23f0-11e9-98c2-4bbb29096f11.PNG">
 
@@ -21,7 +21,7 @@ In order to optimise the gait performance of hemiplegic subjects, training is an
 
 ### References
 1. J.D Schaechter. “Motor rehabilitation and brain plasticity after hemiparetic stroke,” Progress in neurobiology, vol. 73, pp. 61-72, 2004.
-2. S. Lauzière et al. “Understanding spatial and temporal gait asymmetries in individuals post stroke,” International Journal of Physical Medicine and Rehabilitation, vol. 2, no. 201, pp. 1-11, 2014.
+2. S. Lauzière et al. “Understanding spatial and temporal gait asymmetries in individuals post stroke,” International Journal of Physical Medicine and Rehabilitation, vol. 2, no. 201, pp. 1-11, 2014.
 3. H.-S. Kim et al. “Primary and secondary gait deviations of stroke survivors and their association with gait performance,” The Journal of Physical Therapy Science, vol. 28, pp. 2634-2640, 2016.
 
 
