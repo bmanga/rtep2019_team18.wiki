@@ -19,6 +19,11 @@ Analysis of the ankle joint reveals that the foot undergoes dorsiflexion from th
 
 In order to optimise the gait performance of hemiplegic subjects, training is an essential part of the rehabilitation strategy typically employed. Among the most common exercises are weight shifting from one foot to the other, single leg standing, and calf rise. These exercises have been demonstrated to improve the walking ability, independence, and overall quality of life of stroke patients, and are part of the predominant physical therapy approach in the UK and in several other countries.
 
+### References
+1. J.D Schaechter. “Motor rehabilitation and brain plasticity after hemiparetic stroke,” Progress in neurobiology, vol. 73, pp. 61-72, 2004.
+2. S. Lauzière et al. “Understanding spatial and temporal gait asymmetries in individuals post stroke,” International Journal of Physical Medicine and Rehabilitation, vol. 2, no. 201, pp. 1-11, 2014.
+3. H.-S. Kim et al. “Primary and secondary gait deviations of stroke survivors and their association with gait performance,” The Journal of Physical Therapy Science, vol. 28, pp. 2634-2640, 2016.
+
 
 
 
