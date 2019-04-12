@@ -41,7 +41,7 @@ In order to optimise the gait performance of hemiplegic subjects, training is an
 
 #### References
 1. J.D Schaechter. “Motor rehabilitation and brain plasticity after hemiparetic stroke,” Progress in neurobiology, vol. 73, pp. 61-72, 2004.
-2. J. Boudarham et al. "Variations in Kinematics during Clinical Gait Analysis in Stroke Patients,"PlosUne, vol. 8, no. 6, pp. e66421, 2013
+2. J. Boudarham et al. "Variations in Kinematics during Clinical Gait Analysis in Stroke Patients," PlosUne, vol. 8, no. 6, pp. e66421, 2013
 3. S. Lauzière et al. “Understanding spatial and temporal gait asymmetries in individuals post stroke,” International Journal of Physical Medicine and Rehabilitation, vol. 2, no. 201, pp. 1-11, 2014.
 4. H.-S. Kim et al. “Primary and secondary gait deviations of stroke survivors and their association with gait performance,” The Journal of Physical Therapy Science, vol. 28, pp. 2634-2640, 2016.
 
