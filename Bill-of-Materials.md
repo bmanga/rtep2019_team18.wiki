@@ -1,6 +1,6 @@
 The following materials are required to build the presented device:
 
-## Key components
+## Key Components
 <ul>
   <li>Raspberry Pi (RPI 3B +)  </li>
   <li>Battery (<i>Recommended</i> Capacity: 4000mAh/14.8Wh, Size: 70x110x10 mm) </li>
@@ -13,12 +13,12 @@ The following materials are required to build the presented device:
 <li>4 Force Sensitive Resistor (<i>Recommended</i> Model: Interlink Electronics FSR 402, Range = 0-10kg, D<sub>active_area</sub> = 14.68 mm) </li>
 </ul>
 
-## Auditory feedback
+## Auditory Feedback
 <ul>
 <li>Bone-conducting bluetooth headphones (<i>Recommended</i> Model: Docooler S.Wear Z8)</li> 
 </ul>
 
-## Board components 
+## Board Components 
 ### IMU Board
 <ul>
 <li>2 0.1uF capacitors per board</li>
