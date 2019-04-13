@@ -1,0 +1,1 @@
+In this section, you will find the details of the sensors and feedback modalities used, as well as the development of the electronics and the wearables.
