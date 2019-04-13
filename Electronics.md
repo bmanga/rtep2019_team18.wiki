@@ -27,4 +27,6 @@ The second board designed allows for the sensors to be connected to the appropri
 <img width="313" alt="IMU PCB" src="https://user-images.githubusercontent.com/16757699/56078484-76e09d00-5de0-11e9-9186-d2fba0903467.PNG">
 </p>
 
+All the board schematics can be found [here](https://github.com/bmanga/rtep2019_team18/tree/master/hardware/Electronics).
+
 Click [here](https://github.com/bmanga/rtep2019_team18/wiki/Hardware) to go back to the Hardware section of the Wiki.
