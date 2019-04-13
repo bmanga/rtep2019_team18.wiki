@@ -2,6 +2,7 @@
 * [Motivation and Background](https://github.com/bmanga/rtep2019_team18/wiki/Motivation-and-Background)
 * [Real-time Requirements](https://github.com/bmanga/rtep2019_team18/wiki/Real-time-Requirements)
 * [Bill of Materials](https://github.com/bmanga/rtep2019_team18/wiki/Bill-of-Materials)
+* [Electronics](https://github.com/bmanga/rtep2019_team18/wiki/Electronics)
 * [Software](https://github.com/bmanga/rtep2019_team18/wiki/Software)
 * [Sensors and Feedback Modalities](https://github.com/bmanga/rtep2019_team18/wiki/Sensors-and-Feedback-Modalities)
 * [Wearables](https://github.com/bmanga/rtep2019_team18/wiki/Wearables)
