@@ -5,4 +5,4 @@
 * [Software](https://github.com/bmanga/rtep2019_team18/wiki/Software)
 * [Sensors and Feedback Modalities](https://github.com/bmanga/rtep2019_team18/wiki/Sensors-and-Feedback-Modalities)
 * [Wearables](https://github.com/bmanga/rtep2019_team18/wiki/Wearables)
-* [Meet the GAIT Team!](https://github.com/bmanga/rtep2019_team18/wiki/Meet-the-GAIT-Team!)
+* [Meet the GAIT Team!](https://github.com/bmanga/rtep2019_team18/wiki/Meet-the-GAIT-Team)
