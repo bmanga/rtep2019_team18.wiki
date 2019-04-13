@@ -7,5 +7,4 @@
    * [Electronics](https://github.com/bmanga/rtep2019_team18/wiki/Electronics)
    * [Wearables](https://github.com/bmanga/rtep2019_team18/wiki/Wearables)
 * [Software](https://github.com/bmanga/rtep2019_team18/wiki/Software)
-
 * [Meet the GAIT Team!](https://github.com/bmanga/rtep2019_team18/wiki/Meet-the-GAIT-Team)
