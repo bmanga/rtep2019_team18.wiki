@@ -8,6 +8,7 @@
    * [Wearables](https://github.com/bmanga/rtep2019_team18/wiki/Wearables)
 * [Software](https://github.com/bmanga/rtep2019_team18/wiki/Software)
    * [Gait Analysis Algorithm](https://github.com/bmanga/rtep2019_team18/wiki/Gait-Analysis-Algorithm)
+   * [Training Mode GUI](https://github.com/bmanga/rtep2019_team18/wiki/Training-Mode-GUI)
    * [Use Cases and User Stories](https://github.com/bmanga/rtep2019_team18/wiki/Use-Cases-and-User-Stories)
 * [Real-time Characteristics](https://github.com/bmanga/rtep2019_team18/wiki/Real-Time-Characteristics)
    * [Requirements](https://github.com/bmanga/rtep2019_team18/wiki/Requirements)
