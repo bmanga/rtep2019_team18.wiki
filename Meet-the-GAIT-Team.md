@@ -5,5 +5,5 @@ GAIT was born from the work of three Engineering students from the University of
 </p>
 
 This section also contains details on:
-  * [Risk Assessment]
+  * [Risk Assessment](https://github.com/bmanga/rtep2019_team18/wiki/Risk-Assessment)
   * [Project Management](https://github.com/bmanga/rtep2019_team18/wiki/Project-Management).
