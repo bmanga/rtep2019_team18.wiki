@@ -9,7 +9,7 @@
 * [Software](https://github.com/bmanga/rtep2019_team18/wiki/Software)
    * [Gait Analysis Algorithm](https://github.com/bmanga/rtep2019_team18/wiki/Gait-Analysis-Algorithm)
    * [Use Cases and User Stories](https://github.com/bmanga/rtep2019_team18/wiki/Use-Cases-and-User-Stories)
-* [Real-time Characteristics](https://github.com/bmanga/rtep2019_team18/wiki/Real-time-Evaluation)
+* [Real-time Characteristics](https://github.com/bmanga/rtep2019_team18/wiki/Real-Time-Characteristics)
    * [Requirements](https://github.com/bmanga/rtep2019_team18/wiki/Requirements)
    * [Performance Evaluation](https://github.com/bmanga/rtep2019_team18/wiki/Performance-Evaluation)
 * [Meet the GAIT Team!](https://github.com/bmanga/rtep2019_team18/wiki/Meet-the-GAIT-Team)
