@@ -1,7 +1,6 @@
 ### Contents
 * [Home](https://github.com/bmanga/rtep2019_team18/wiki)
 * [Motivation and Background](https://github.com/bmanga/rtep2019_team18/wiki/Motivation-and-Background)
-* [Real-time Requirements](https://github.com/bmanga/rtep2019_team18/wiki/Real-time-Requirements)
 * [Bill of Materials](https://github.com/bmanga/rtep2019_team18/wiki/Bill-of-Materials)
 * [Hardware](https://github.com/bmanga/rtep2019_team18/wiki/Hardware)
    * [Sensors and Feedback Hardware](https://github.com/bmanga/rtep2019_team18/wiki/Sensors-and-Feedback-Hardware)
@@ -10,4 +9,5 @@
 * [Software](https://github.com/bmanga/rtep2019_team18/wiki/Software)
    * [Gait Analysis Algorithm](https://github.com/bmanga/rtep2019_team18/wiki/Gait-Analysis-Algorithm)
    * [Use Cases and User Stories](https://github.com/bmanga/rtep2019_team18/wiki/Use-Cases-and-User-Stories)
+* [Real-time Evaluation](https://github.com/bmanga/rtep2019_team18/wiki/Real-time-Requirements)
 * [Meet the GAIT Team!](https://github.com/bmanga/rtep2019_team18/wiki/Meet-the-GAIT-Team)
