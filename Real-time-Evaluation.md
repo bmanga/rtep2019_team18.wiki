@@ -37,7 +37,7 @@ Implementation was done in userspace. Despite the tight real time requirements o
 
 WebSockets were used for communication from a streaming server to the client application, using binary data. No conversions were necessary.
 
-*How many threads are needed and/or how can the load be distributed to allow a responsive application?
+**7. Threads**
 
 In Gait mode, separate threads are used for the following tasks:
     1. FFT computation and calculation of the dominant gait frequency
