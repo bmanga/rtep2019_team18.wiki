@@ -7,3 +7,5 @@ In Gait mode, the characteristics of the patient's walking are detected, with au
 ## Training Mode
 
 Training mode offers typical game-based rehabilitation exercises, including weight shifting and calf pushes, which are streamed to an external device. During weight shifting, the user is required to move his/her weight from one foot to the other to reach the force targets set in two display bars, corresponding to fractions of the body weight, which was pre-recorded during calibration. Similarly, targets are set in the calf pushes exercises, whereby the user is to shift his/her weight from heel to toes. In this exercise, targets are displayed in the form of concentric rings.
+
+Click [here](https://github.com/bmanga/rtep2019_team18/wiki/Software) to go back to the Software section of the Wiki.
