@@ -5,7 +5,7 @@ Two are the modes of operation for the software, namely Gait and Training mode. 
 
 Training mode offers typical game-based rehabilitation exercises, including weight shifting and calf pushes, which are streamed to an external device. During weight shifting, the user is required to move his/her weight from one foot to the other to reach the force targets set in two display bars, corresponding to fractions of the body weight, which was pre-recorded during calibration. Similarly, targets are set in the calf pushes exercises, whereby the user is to shift his/her weight from heel to toes. In this exercise, targets are displayed in the form of concentric rings.
 
-## Software design
+## General Architecture
 
 ### Data Acquisition
 Movement is recorded by polling each of the aforementioned sensors, with separate threads handling the data from the FSRs and IMUs. When data becomes available from one of these sensors, the relative thread will be activated and the data will be read in for processing.
