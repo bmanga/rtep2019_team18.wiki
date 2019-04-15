@@ -6,6 +6,7 @@ In the healthy walk, a complete gait cycle lasts approximately 1.05s, with 60.4%
 ## Training Mode
 In addition to auditory assistance, training mode provides visual feedback through the GUI displaying interactive games. In this context, a response time of 100 ms is perceived as instantaneous by the user [2], and it is therefore considered the real-time requirement to be met during this mode.
 
+Click [here](https://github.com/bmanga/rtep2019_team18/wiki/Real-Time-Characteristics) to go back to the Real Time Characteristics section of the wiki. 
 #### References
 1. J. Boudarham et al. "Variations in Kinematics during Clinical Gait Analysis in Stroke Patients," PlosUne, vol. 8, no. 6, pp. e66421, 2013
 2. R. B. Miller. "Response time in man-computer conversational transactions," Proceeding AFIPS '68 (Fall, part I), pp. 267-277, 1968.
