@@ -8,7 +8,7 @@ For Gait mode, a circular buffer of 256 entries was used. This allows storage of
 
 ### **3. Buffering**
 
-The use of a circular buffer does not introduce delay to the real-time system. In Gait mode, latency arises from the data-analysis algorithm evaluation frequency of 1Hz. This corresponds to a delay of 1s, which is subjected to increase by up to 1 gait cycle, depending on the timing of the new incoming signal. Therefore, feedback on the nature of the gait will be provided with a latency of 1 to 2.32 seconds from occurrence of any gait abnormalities. This meets the aforementioned requirement of 2.64 second.
+The use of a circular buffer does not introduce delay to the real-time system. In Gait mode, latency arises from the data-analysis algorithm evaluation frequency of 1Hz. This corresponds to a delay of 1s, which is subjected to increase by up to 1 gait cycle, depending on the timing of the new incoming signal. Therefore, feedback on the nature of the gait will be provided with a latency of 1 to 2.32 seconds from occurrence of any gait abnormalities. This meets the aforementioned requirement of 2.64 seconds.
 
 In Training mode, delay will depend upon the network, with a latency of 0.05 ms if the application runs locally. Testing resulted in a delay of up to 10 ms, when connected to an external network. The real-time requirement of 100 ms is therefore met during Training mode.
 
