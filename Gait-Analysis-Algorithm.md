@@ -13,3 +13,5 @@ Each signal is then chunked into gait cycles using peak analysis, and the last c
 
 ## Communication architecture
 A streamer executable gathers data from all sensors and acts as a websockets server, sending the data over a specific port (9004). Other executables act as clients that connect to the server. This allows communication both through the internet on different machines and both locally on the Raspberry Pi. These executables include StreamReader, QtSensorsDisplay, and GaitAnalysis.
+
+Click [here](https://github.com/bmanga/rtep2019_team18/wiki/Software) to go back to the Software section of the Wiki.
