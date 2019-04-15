@@ -6,3 +6,5 @@ Separate threads are used to process the data from the pressure sensors and IMUs
 
 ## I/O
 User interaction with the software takes place primarily through use of a GUI. From the GUI, the user is able to receive feedback on their gait characteristics and performance during training, as well as to switch between the two modes offered by this device.
+
+Click [here](https://github.com/bmanga/rtep2019_team18/wiki/Software) to go back to the Software section of the Wiki.
