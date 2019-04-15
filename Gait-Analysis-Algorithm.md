@@ -7,4 +7,12 @@ A Convolutional Neural Network (CNN) was used to classify walking by the gait na
 
 ## Signal Processing for CNN training
 ### Filtering, Chunking, Resampling
-Each raw data series was filtered using a 5<sup>th</sup>-order Butterworth bandpass filter around the dominant frequency. Each signal was then chunked into gait cycles using peak analysis, and finally resampled to 20 data points.
+PRIMA FFT PERIODICALLY = 5S
+THEN
+Each raw data series was filtered using a 5<sup>th</sup>-order Butterworth bandpass filter around the dominant frequency. PERIODICALLY ON A DIFFERENT THREAD.
+AT THE SAME TIME - TAKE DOMINANT FREQUENCY AND APPLY BANDPASS
+Each signal was then chunked into gait cycles using peak analysis, and finally resampled to 20 data points.
+
+## Communication architecture
+1. Streamer executable gathers data from all sensors and acts as a websockets server streaming the data over a specific port (9004)
+2. Other executables act as clients that connect to the server. This allows communication both through the internet on different machines and both locally on the Raspberry Pi. These executables include StreamReader, QtSensorsDisplay, and GaitAnalysis.
