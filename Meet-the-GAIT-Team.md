@@ -4,3 +4,5 @@ GAIT was born from the work of three Engineering students from the University of
 	<img src="https://user-images.githubusercontent.com/46964367/56071809-bed3d580-5d88-11e9-8f47-75606d0823a2.png" width = 700>
 </p>
 
+This section also contains details on
+   *[Project Management](https://github.com/bmanga/rtep2019_team18/wiki/Project-Management)
