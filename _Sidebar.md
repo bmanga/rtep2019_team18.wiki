@@ -13,3 +13,4 @@
    * [Requirements](https://github.com/bmanga/rtep2019_team18/wiki/Requirements)
    * [Performance Evaluation](https://github.com/bmanga/rtep2019_team18/wiki/Performance-Evaluation)
 * [Meet the GAIT Team!](https://github.com/bmanga/rtep2019_team18/wiki/Meet-the-GAIT-Team)
+   * [Project Management](https://github.com/bmanga/rtep2019_team18/wiki/Project-Management)
