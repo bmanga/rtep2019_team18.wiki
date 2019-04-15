@@ -13,4 +13,5 @@
    * [Requirements](https://github.com/bmanga/rtep2019_team18/wiki/Requirements)
    * [Performance Evaluation](https://github.com/bmanga/rtep2019_team18/wiki/Performance-Evaluation)
 * [Meet the GAIT Team!](https://github.com/bmanga/rtep2019_team18/wiki/Meet-the-GAIT-Team)
+   * [Risk Assessment](https://github.com/bmanga/rtep2019_team18/wiki/Risk-Assessment)
    * [Project Management](https://github.com/bmanga/rtep2019_team18/wiki/Project-Management)
