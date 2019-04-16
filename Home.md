@@ -15,4 +15,4 @@ Secondly, the [Hardware](https://github.com/bmanga/rtep2019_team18/wiki/Hardware
 
 Thirdly, the [Software Design](https://github.com/bmanga/rtep2019_team18/wiki/Software) is discussed and documentations is provided.
 
-Finally, a discussion on the [Real-time Requirements](https://github.com/bmanga/rtep2019_team18/wiki/Real-Time-Characteristics) necessary to provide the user with effective feedback on their gait performance and training progress is presented, and the contributors are introduced in the [Meet the GAIT Team!](https://github.com/bmanga/rtep2019_team18/wiki/Meet-the-GAIT-Team).
+Finally, a discussion on the [Real-time Requirements](https://github.com/bmanga/rtep2019_team18/wiki/Real-Time-Characteristics) necessary to provide the user with effective feedback on their gait performance and training progress is presented, and the contributors are introduced in the [Meet the GAIT Team!](https://github.com/bmanga/rtep2019_team18/wiki/Meet-the-GAIT-Team) section.
